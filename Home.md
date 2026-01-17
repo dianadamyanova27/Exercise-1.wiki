@@ -1,5 +1,5 @@
 # Welcome to the Exercise-1 wiki!
-![alt](IMG_2222.CR2)
+[[File:IMG_2222.CR2|220px|center|thumb|link=Help:Adding images|alt=alt text|class=html-class|Some caption]]
 # Heading 1
 ## Heading 2
 ### Heading 3
