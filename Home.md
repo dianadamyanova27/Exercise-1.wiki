@@ -1,4 +1,5 @@
 # Welcome to the Exercise-1 wiki!
+![alt](IMG_2222.CR2)
 # Heading 1
 ## Heading 2
 ### Heading 3
