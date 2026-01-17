@@ -1,4 +1,5 @@
 # Welcome to the Exercise-1 wiki!
+![](https://github.com/dianadamyanova27/Exercise-1/blob/main/wiki_images/kote.jpg)
 # Heading 1
 ## Heading 2
 ### Heading 3
