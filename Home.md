@@ -6,4 +6,10 @@
 ### Heading 3
 ![kote](https://github.com/user-attachments/assets/419209cb-1eed-4478-8543-64658d644f2d)
 [dianadamyanova@yahoo.com](mailto:dianadamyanova@yahoo.com)
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=ZoK63Bk7pgw"> 
+		<img src="https://img.youtube.com/vi/ZoK63Bk7pgw/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 
